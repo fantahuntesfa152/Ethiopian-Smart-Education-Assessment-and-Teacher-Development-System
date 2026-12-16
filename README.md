@@ -1,0 +1,2 @@
+# Ethiopian-Smart-Education-Assessment-and-Teacher-Development-System
+An integrated digital platform designed to modernize Ethiopian school management through student assessment, online examinations, teacher performance evaluation, CPD, and school administration. It aims to improve educational quality, efficiency, accountability, and accessibility through a responsive website and Android application.
